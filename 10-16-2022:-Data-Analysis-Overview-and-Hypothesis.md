@@ -13,11 +13,11 @@ Investigate if the number of database updates impacts the availability of long-t
 
 2. How many databases (published more than 10 years ago) have recent updates (updates in the past 10 years)?
 
-**Hypothesis** : Most of the old databases (published more than 10 years ago) do not have recent or current updates.
+**Hypothesis** : Most of the old databases (published more than 10 years ago) do not have recent/current updates and the number of updates decrease over time since it was published.
 
 **Methods** : Examine old databases (published more than 10 years ago) and record the number of updates each year from when it was published to the current time.
 
-**Potential visualizations**: Histogram or Box Plot.
+**Potential visualizations**: Histogram or Line Plot.
 
 3. What is the proportion of available/unavailable databases with a high, medium or no updates?
 
