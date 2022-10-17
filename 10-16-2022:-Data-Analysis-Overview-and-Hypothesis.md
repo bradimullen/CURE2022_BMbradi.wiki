@@ -4,6 +4,7 @@ Investigate if the number of database updates impacts the availability of long-t
 ## Research questions: 
 
 1. How many databases have a very high number of published updates (more than 5 updates), a medium range number of updates (5 to 2 updates), and no updates?
+
 **Hypothesis** : A large proportion of databases have a medium range of updates (5 to 2 updates).
 
 **Methods** : Gather the number of databases with a very high number of published updates (more than 5 updates), a medium range number of updates (5 to 2 updates), and no updates.
@@ -24,7 +25,7 @@ Investigate if the number of database updates impacts the availability of long-t
 
 **Methods** : Separately examine the number of databases that are available and unavailable for databases with a high number of updates, a medium number of updates, and no updates.
 
-**Potential visualizations**: Column Chart
+**Potential visualizations**: Column Chart.
 
 ## Dataset description:
 
